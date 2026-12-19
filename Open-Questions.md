@@ -2,7 +2,7 @@
 
 # Open questions
 
-These questions follow from the [project premise](Project-Premise). The project owner will decide which ideas to pursue.
+These questions follow from the [project premise](Project-Premise). They are open for brainstorming, design discussion and adversarial review in [GitHub Discussions](https://github.com/trepidity/NativeCascade/discussions). Counterexamples and arguments against an idea are welcome. The project owner will decide which ideas to pursue.
 
 ## Project premise
 
@@ -14,6 +14,7 @@ These questions follow from the [project premise](Project-Premise). The project 
 
 ## Related pages
 
+- [Discussions](https://github.com/trepidity/NativeCascade/discussions) is the place to debate these questions.
 - [Documentation policy](Documentation-Policy) explains where approved choices belong.
 
 ## Sources

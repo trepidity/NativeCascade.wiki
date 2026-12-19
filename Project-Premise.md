@@ -12,10 +12,12 @@ With NativeCascade, you would describe the controls in HTML, style them in CSS a
 Imagine a download manager. Each transfer shows a filename, a progress bar and a Pause button. The HTML tells the compiler which element reports progress and which one accepts input.
 
 ```html
-<div class="transfer">
-  <span>Summer photos.zip</span>
-  <progress aria-label="Summer photos.zip progress" value="64" max="100"></progress>
-  <button aria-label="Pause Summer photos.zip">Pause</button>
+<div class="transfers">
+  <div class="transfer">
+    <span>Summer photos.zip</span>
+    <progress aria-label="Summer photos.zip progress" value="64" max="100"></progress>
+    <button aria-label="Pause Summer photos.zip">Pause</button>
+  </div>
 </div>
 ```
 
@@ -35,12 +37,20 @@ The first layout places all three elements in a row. The progress bar stretches 
 }
 ```
 
-In a narrow panel, the bar might shrink until it becomes hard to read. A designer could add two rules to give it the full width of a second row.
+In a narrow panel, the bar might shrink until it becomes hard to read. A designer could make the surrounding panel a query container and add two rules, inside a container query, to give the bar the full width of a second row when that panel is narrow.
 
 ```css
-.transfer { grid-template-columns: 1fr auto; }
-.transfer progress { grid-area: 2 / 1 / 3 / -1; }
+.transfers {
+  container-type: inline-size;
+}
+
+@container (max-width: 480px) {
+  .transfer { grid-template-columns: 1fr auto; }
+  .transfer progress { grid-area: 2 / 1 / 3 / -1; }
+}
 ```
+
+The container query keeps the narrow rules from overriding the row layout at every size. The width is an illustration, not a chosen breakpoint.
 
 Both layouts would use the same application code to count incoming bytes and pause the transfer. How developers connect that code to the controls is still open.
 

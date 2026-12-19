@@ -7,6 +7,7 @@
 
 * [Project premise](Project-Premise)
 * [Open questions](Open-Questions)
+* [Discussions](https://github.com/trepidity/NativeCascade/discussions)
 
 **Reference**
 
